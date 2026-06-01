@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Dashboard — Stackly Hospital & Medical</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Cinzel:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+</head>
+<body>
+  <!-- SPLASH -->
+  <div id="splash" class="splash hidden">
+    <div class="splash-inner"><div class="splash-cross"></div>
+      <div class="splash-logo-ring"></div>
+      <div class="splash-logo-ring ring2"></div>
+      <div class="splash-logo-ring ring3"></div>
+      <div class="splash-icon"><i class="fa-solid fa-plus"></i></div>
+      <div class="splash-brand">STACKLY</div>
+      <div class="splash-tag">Hospital &amp; Medical</div>
+      <div class="splash-text">Initializing Stackly</div>
+      <div class="splash-dots"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+  <div class="dashboard-page research-dash">
+    <aside class="dash-sidebar research-sidebar">
+      <div class="dsb-logo" onclick="triggerSplash()"><div class="logo-mark sm"><i class="fa-solid fa-plus"></i></div><span>STACKLY</span></div>
+      <nav class="dsb-nav">
+        <a href="404.html" class="dsb-link active"><i class="fa-solid fa-chart-line"></i> Overview</a>
+        <a href="404.html" class="dsb-link"><i class="fa-solid fa-flask"></i> Active Trials</a>
+        <a href="404.html" class="dsb-link"><i class="fa-solid fa-database"></i> Patient Data</a>
+        <a href="404.html" class="dsb-link"><i class="fa-solid fa-book-medical"></i> Publications</a>
+        <a href="404.html" class="dsb-link"><i class="fa-solid fa-users"></i> Collaborators</a>
+        <a href="404.html" class="dsb-link"><i class="fa-solid fa-file-circle-check"></i> Ethics Board</a>
+        <a href="404.html" class="dsb-link"><i class="fa-solid fa-chart-bar"></i> Analytics</a>
+        <a href="404.html" class="dsb-link"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <a href="index.html" class="dsb-logout"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-topbar">
+        <div><h2>Research Dashboard</h2><p>Stackly Research Institute — <span id="rdDate"></span></p></div>
+        <a href="404.html" class="btn-primary sm"><i class="fa-solid fa-plus"></i> New Protocol</a>
+      </div>
+      <div class="dash-widgets">
+        <div class="dw-card indigo" onclick="window.location.href='404.html'"><div class="dw-icon"><i class="fa-solid fa-flask"></i></div><div><h4>Active Trials</h4><p>7 ongoing studies</p></div></div>
+        <div class="dw-card emerald" onclick="window.location.href='404.html'"><div class="dw-icon"><i class="fa-solid fa-users"></i></div><div><h4>Enrolled Patients</h4><p>342 participants</p></div></div>
+        <div class="dw-card amber" onclick="window.location.href='404.html'"><div class="dw-icon"><i class="fa-solid fa-book-medical"></i></div><div><h4>Publications</h4><p>28 papers published</p></div></div>
+        <div class="dw-card crimson" onclick="window.location.href='404.html'"><div class="dw-icon"><i class="fa-solid fa-triangle-exclamation"></i></div><div><h4>Pending Approvals</h4><p>3 awaiting ethics board</p></div></div>
+      </div>
+      <div class="dash-grid">
+        <div class="dg-card wide"><h3><i class="fa-solid fa-flask"></i> Active Clinical Trials</h3>
+          <div class="trial-table">
+            <div class="tt-header"><span>Study Title</span><span>Phase</span><span>Enrolled</span><span>Target</span><span>Status</span></div>
+            <div class="tt-row"><span>Novel Immunotherapy for Stage III NSCLC</span><span class="tt-phase p2">Phase II</span><span>48</span><span>80</span><span class="tt-status active">Active</span></div>
+            <div class="tt-row"><span>Genetic Markers in Early-Onset Alzheimer's</span><span class="tt-phase p3">Phase III</span><span>112</span><span>150</span><span class="tt-status active">Active</span></div>
+            <div class="tt-row"><span>Robotic vs. Open Surgery Outcomes Study</span><span class="tt-phase p4">Observational</span><span>76</span><span>100</span><span class="tt-status recruit">Recruiting</span></div>
+            <div class="tt-row"><span>Gut Microbiome &amp; Type-2 Diabetes Correlation</span><span class="tt-phase p1">Phase I</span><span>24</span><span>40</span><span class="tt-status recruit">Recruiting</span></div>
+            <div class="tt-row"><span>Pediatric Vaccine Safety Surveillance 2026</span><span class="tt-phase p4">Surveillance</span><span>82</span><span>200</span><span class="tt-status active">Active</span></div>
+          </div>
+        </div>
+        <div class="dg-card"><h3><i class="fa-solid fa-book-open"></i> Recent Publications</h3>
+          <div class="pub-list">
+            <div class="pub-item"><div class="pub-icon"><i class="fa-solid fa-file-lines"></i></div><div><strong>Immunotherapy outcomes in solid tumors</strong><span>Journal of Oncology, April 2026</span></div></div>
+            <div class="pub-item"><div class="pub-icon"><i class="fa-solid fa-file-lines"></i></div><div><strong>AI-assisted ECG interpretation accuracy</strong><span>Cardiology Research, March 2026</span></div></div>
+            <div class="pub-item"><div class="pub-icon"><i class="fa-solid fa-file-lines"></i></div><div><strong>Robotic knee arthroplasty 3-year follow-up</strong><span>Orthopedic Surgery Int., Feb 2026</span></div></div>
+          </div>
+        </div>
+        <div class="dg-card"><h3><i class="fa-solid fa-file-circle-check"></i> Ethics Board Queue</h3>
+          <div class="ethics-list">
+            <div class="el-item"><div class="el-dot amber"></div><div><strong>Genomic Data Sharing Protocol</strong><span>Submitted May 20 • Review pending</span></div></div>
+            <div class="el-item"><div class="el-dot amber"></div><div><strong>Pediatric Drug Dosage Study v2</strong><span>Submitted May 18 • Awaiting sign-off</span></div></div>
+            <div class="el-item"><div class="el-dot crimson"></div><div><strong>Stem Cell Therapy Expansion Proposal</strong><span>Submitted May 10 • Revision requested</span></div></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

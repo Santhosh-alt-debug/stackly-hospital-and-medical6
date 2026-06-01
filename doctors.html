@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctors — Stackly Hospital & Medical</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Cinzel:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+</head>
+<body>
+  <!-- SPLASH -->
+  <div id="splash" class="splash hidden">
+    <div class="splash-inner"><div class="splash-cross"></div>
+      <div class="splash-logo-ring"></div>
+      <div class="splash-logo-ring ring2"></div>
+      <div class="splash-logo-ring ring3"></div>
+      <div class="splash-icon"><i class="fa-solid fa-plus"></i></div>
+      <div class="splash-brand">STACKLY</div>
+      <div class="splash-tag">Hospital &amp; Medical</div>
+      <div class="splash-text">Initializing Stackly</div>
+      <div class="splash-dots"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo" id="navLogo">
+        <div class="logo-mark"><i class="fa-solid fa-plus"></i></div>
+        <div class="logo-text">
+          <span class="logo-stackly">STACKLY</span>
+          <span class="logo-sub">HOSPITAL &amp; MEDICAL</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-page="home">Home</a></li>
+        <li><a href="services.html" class="nav-link" data-page="services">Services</a></li>
+        <li><a href="doctors.html" class="nav-link active" data-page="doctors">Doctors</a></li>
+        <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
+        <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+        <li class="nav-auth-li"><a href="login.html" class="nav-btn-login nav-auth-btn" data-page="login">Login</a></li>
+        <li class="nav-auth-li"><a href="signup.html" class="nav-btn-signup nav-auth-btn" data-page="signup">Sign Up</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <button class="nav-close-btn" id="navCloseBtn" aria-label="Close menu" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </nav>
+  <div class="inner-hero">
+    <div class="ih-bg"></div>
+    <div class="ih-img" style="background-image:url('https://images.unsplash.com/photo-1579154204601-01588f351e67?w=1400&fm=webp&q=40')"></div>
+    <div class="ih-content">
+      <div class="ih-icon-block"><div class="ih-page-icon"><i class="fa-solid fa-user-doctor"></i></div></div>
+      <div class="ih-title-block">
+        <div class="ih-breadcrumb"><span>Home</span><i class="fa-solid fa-chevron-right"></i><span>Doctors</span></div>
+        <h1>Our <em>Doctors</em></h1>
+      </div>
+      <div class="ih-desc-block"><p>Internationally trained specialists committed to delivering the finest standard of care to every patient.</p></div>
+    </div>
+  </div>
+  <div class="ih-stat-ribbon">
+    <div class="container">
+      <div class="ih-stat-inner">
+        <div class="ih-stat-item"><i class="fa-solid fa-user-doctor"></i><div><strong>120+</strong><span>Expert Doctors</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-stethoscope"></i><div><strong>40+</strong><span>Specializations</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-award"></i><div><strong>NABH</strong><span>Accredited</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-star"></i><div><strong>4.9 / 5</strong><span>Patient Rating</span></div></div>
+      </div>
+    </div>
+  </div>
+  <section class="inner-section">
+    <div class="container">
+      <div class="doctors-full-grid">
+
+        <div class="df-card">
+          <div class="df-img"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&fm=webp&q=80" alt="Dr. Aravind Kumar" /></div>
+          <div class="df-info"><h3>Dr. Aravind Kumar</h3><span class="df-spec">Senior Cardiologist &amp; Interventional Cardiology</span><p class="df-desc">MBBS, MD, DM (Cardiology) — AIIMS Delhi. Fellowship from Johns Hopkins, USA. Pioneer of structural heart disease interventions in South India with over 3,000 successful procedures.</p><div class="df-tags"><span>Heart Failure</span><span>Angioplasty</span><span>Valve Repair</span></div><div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 18 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div><a href="404.html" class="btn-primary sm">Book Appointment</a></div>
+        </div>
+
+        <div class="df-card">
+          <div class="df-img"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&fm=webp&q=80" alt="Dr. Priya Nair" /></div>
+          <div class="df-info"><h3>Dr. Priya Nair</h3><span class="df-spec">Consultant Neurologist &amp; Stroke Specialist</span><p class="df-desc">MBBS, MD (Medicine), DM (Neurology) — CMC Vellore. Fellowship in Vascular Neurology, Cleveland Clinic. Leads the Comprehensive Stroke Program at Stackly.</p><div class="df-tags"><span>Stroke</span><span>Epilepsy</span><span>Movement Disorders</span></div><div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 14 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.8/5.0</div><a href="404.html" class="btn-primary sm">Book Appointment</a></div>
+        </div>
+
+        <div class="df-card">
+          <div class="df-img"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500&fm=webp&q=80" alt="Dr. Ramesh Babu" /></div>
+          <div class="df-info"><h3>Dr. Ramesh Babu</h3><span class="df-spec">Chief Orthopedic Surgeon &amp; Joint Replacement</span><p class="df-desc">MBBS, MS (Ortho), Fellowship in Arthroplasty — University of Bern, Switzerland. Over 5,000 joint replacements performed. Expert in robotic-assisted knee and hip surgery.</p><div class="df-tags"><span>Knee Replacement</span><span>Hip Surgery</span><span>Spine</span></div><div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 22 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div><a href="404.html" class="btn-primary sm">Book Appointment</a></div>
+        </div>
+
+        <div class="df-card">
+          <div class="df-img"><img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=500&fm=webp&q=80" alt="Dr. Meena Sundaram" /></div>
+          <div class="df-info"><h3>Dr. Meena Sundaram</h3><span class="df-spec">Senior Oncologist &amp; Hematology Specialist</span><p class="df-desc">MBBS, MD, DM (Medical Oncology) — Tata Memorial, Mumbai. Research fellow, MD Anderson Cancer Center, Texas. Specializes in precision oncology and immunotherapy protocols.</p><div class="df-tags"><span>Breast Cancer</span><span>Leukemia</span><span>Immunotherapy</span></div><div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 16 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.8/5.0</div><a href="404.html" class="btn-primary sm">Book Appointment</a></div>
+        </div>
+
+        <div class="df-card">
+          <div class="df-img"><img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=500&fm=webp&q=80" alt="Dr. Vijay Anand" /></div>
+          <div class="df-info"><h3>Dr. Vijay Anand</h3><span class="df-spec">Neurosurgeon &amp; Skull Base Surgery</span><p class="df-desc">MBBS, MS (Surgery), MCh (Neurosurgery) — NIMHANS Bangalore. Fellowship, University Hospital Zurich. Expert in minimally invasive brain tumor resection and spinal cord surgeries.</p><div class="df-tags"><span>Brain Tumors</span><span>Spinal Surgery</span><span>Vascular</span></div><div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 19 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div><a href="404.html" class="btn-primary sm">Book Appointment</a></div>
+        </div>
+
+        <div class="df-card">
+          <div class="df-img"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&fm=webp&q=80" alt="Dr. Kavitha Rajan" /></div>
+          <div class="df-info"><h3>Dr. Kavitha Rajan</h3><span class="df-spec">Pediatrician &amp; Neonatologist</span><p class="df-desc">MBBS, MD (Pediatrics), Fellowship in Neonatology — AIIMS Chennai. Passionate advocate for child health, she has established the award-winning NICU program at Stackly, reducing neonatal mortality by 40%.</p><div class="df-tags"><span>Neonatology</span><span>Pediatric ICU</span><span>Vaccines</span></div><div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 12 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div><a href="404.html" class="btn-primary sm">Book Appointment</a></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="ft-bg"><div class="ft-orb f1"></div><div class="ft-orb f2"></div></div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="fg-col brand-col">
+            <div class="footer-logo" id="footerLogo">
+              <div class="logo-mark"><i class="fa-solid fa-plus"></i></div>
+              <div class="logo-text"><span class="logo-stackly">STACKLY</span><span class="logo-sub">HOSPITAL &amp; MEDICAL</span></div>
+            </div>
+            <p class="footer-tagline">Healing with Heart. Leading with Science. Transforming lives across Tamil Nadu since 2010.</p>
+            <div class="footer-address"><i class="fa-solid fa-location-dot"></i><span>Chinna Thirupathi, Salem,<br/>Tamil Nadu — 636 001</span></div>
+            <div class="footer-social">
+              <a href="404.html" class="soc-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="404.html" class="soc-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="404.html" class="soc-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="404.html" class="soc-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="404.html" class="soc-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="fg-col">
+            <h4 class="fg-title">Quick Links</h4>
+            <ul class="fg-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="doctors.html">Our Doctors</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="404.html">Careers</a></li>
+            </ul>
+          </div>
+          <div class="fg-col">
+            <h4 class="fg-title">Departments</h4>
+            <ul class="fg-list">
+              <li><a href="services.html">Cardiology</a></li>
+              <li><a href="services.html">Neurology</a></li>
+              <li><a href="services.html">Orthopedics</a></li>
+              <li><a href="services.html">Oncology</a></li>
+              <li><a href="services.html">Pediatrics</a></li>
+              <li><a href="services.html">Ophthalmology</a></li>
+              <li><a href="services.html">Psychiatry</a></li>
+              <li><a href="services.html">Rehabilitation</a></li>
+            </ul>
+          </div>
+          <div class="fg-col">
+            <h4 class="fg-title">Patient Services</h4>
+            <ul class="fg-list">
+              <li><a href="404.html">Book Appointment</a></li>
+              <li><a href="404.html">Tele-Consultation</a></li>
+              <li><a href="404.html">Lab Reports</a></li>
+              <li><a href="404.html">Insurance &amp; Billing</a></li>
+              <li><a href="404.html">Health Packages</a></li>
+              <li><a href="404.html">International Patients</a></li>
+              <li><a href="404.html">Patient Rights</a></li>
+            </ul>
+          </div>
+          <div class="fg-col">
+            <h4 class="fg-title">Contact &amp; Hours</h4>
+            <div class="fg-contact">
+              <div class="fgc-item"><i class="fa-solid fa-phone"></i><span>1800-STACKLY (Toll Free)</span></div>
+              <div class="fgc-item"><i class="fa-solid fa-phone-volume"></i><span>+91 427 000 0000</span></div>
+              <div class="fgc-item"><i class="fa-solid fa-envelope"></i><a href="contact.html" style="color:inherit;">info@stacklyhospital.com</a></div>
+              <div class="fgc-item emergency"><i class="fa-solid fa-truck-medical"></i><span>Emergency 24 / 7</span></div>
+            </div>
+            <div class="fg-hours">
+              <div class="fgh-row"><span>OPD</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="fgh-row"><span>Mon – Saturday</span><span>All Departments</span></div>
+              <div class="fgh-row highlight"><span>Emergency</span><span>24 Hrs / 365 Days</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-newsletter">
+          <div class="fn-text"><h4>Stay Informed with Stackly Health Updates</h4><p>Subscribe for the latest health tips, news, and hospital updates</p></div>
+          <div class="fn-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" />
+            <button onclick="subscribeNewsletter()">Subscribe</button>
+          </div>
+          <span class="cf-error" id="newsletter-err" style="color:#f4a5a5;margin-top:8px;display:block;min-height:16px;font-size:12px;"></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="fb-inner">
+          <p>&copy; 2026 Stackly Hospital &amp; Medical. All Rights Reserved. Chinna Thirupathi, Salem.</p>
+          <div class="fb-links">
+            <a href="404.html">Privacy Policy</a>
+            <a href="404.html">Terms of Use</a>
+            <a href="404.html">Sitemap</a>
+            <a href="404.html">Accessibility</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
